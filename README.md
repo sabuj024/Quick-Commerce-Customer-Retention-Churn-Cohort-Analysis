@@ -1,4 +1,4 @@
-# Blinkit Customer Retention, Churn & Cohort Analysis
+# Customer Retention, Churn & Cohort Analysis
 
 ## Project Overview
 

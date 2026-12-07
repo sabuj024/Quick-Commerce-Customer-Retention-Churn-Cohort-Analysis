@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This project focuses on understanding customer purchasing behaviour, retention patterns, and churn in a Blinkit-focused quick-commerce case study. The objective is to analyze order data, identify potential reasons for customer loss, and translate the findings into actionable business recommendations.
+This project focuses on understanding customer purchasing behaviour, retention patterns, and churn in a quick-commerce case study. The objective is to analyze order data, identify potential reasons for customer loss, and translate the findings into actionable business recommendations.
 
 Using Python, SQL, and Excel, I explored customer churn, repeat purchases, cancellation reasons, revenue trends, and city-level customer patterns. The project also includes plans for an interactive Power BI dashboard and a business report to communicate the findings to stakeholders.
 

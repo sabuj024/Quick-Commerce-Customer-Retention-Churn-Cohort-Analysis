@@ -1,4 +1,4 @@
-# Customer Retention, Churn & Cohort Analysis
+# Quick-Commerce Customer Retention, Churn & Cohort Analysis
 
 ## Project Overview
 
